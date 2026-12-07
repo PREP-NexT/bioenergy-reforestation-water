@@ -1,6 +1,6 @@
 ## Code for "Opposing water outcomes of bioenergy and reforestation-based mitigation pathways"
 
-This folder contains the Python scripts for Figures 1–5 of the *Science Advances* paper "Opposing water outcomes of bioenergy and reforestation-based mitigation pathways". The figures compare the **SSP226Lu-BIOCROP** and **SSP126Lu-REFOREST** scenarios. Here, `P` is precipitation and `E` is evaporation.
+This folder contains the Python scripts for Figures 1–5 of the *Science Advances* paper "Opposing water outcomes of bioenergy and reforestation-based mitigation pathways". The figures compare the **SSP226Lu-BIOCROP** and **SSP126Lu-REFOREST** scenarios, examining changes in P − E, the spatial inequality and seasonal contrast of P − E, socioeconomic exposure to P − E reductions, and basin-scale carbon–water synergies and trade-offs. Here, `P` is precipitation and `E` is evaporation.
 
 
 ## Figure scripts
