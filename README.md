@@ -1,6 +1,6 @@
 ## Code for "Opposing water outcomes of bioenergy and reforestation-based mitigation pathways"
 
-This repository contains the Python scripts used to reproduce Figures 1–5 of a study on how large-scale bioenergy crop expansion and reforestation affect future atmospheric water availability (precipitation minus evaporation, P − E). The study compares SSP226Lu-BIOCROP and SSP126Lu-REFOREST, examining changes in P − E, the spatial inequality and seasonal contrast of P − E, socioeconomic exposure to P − E reductions, and basin-scale carbon–water synergies and trade-offs. The README documents the inputs and run instructions for each figure. Figures 3–5 require precomputed analysis outputs.
+This folder contains the Python scripts for Figures 1–5 of the *Science Advances* paper "Opposing water outcomes of bioenergy and reforestation-based mitigation pathways". The figures compare the **SSP226Lu-BIOCROP** and **SSP126Lu-REFOREST** scenarios. Here, `P` is precipitation and `E` is evaporation.
 
 
 ## Figure scripts
