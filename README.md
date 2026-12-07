@@ -1,6 +1,7 @@
 ## Code for "Opposing water outcomes of bioenergy and reforestation-based mitigation pathways"
 
-This folder contains the Python scripts for Figures 1–5 of the *Science Advances* paper "Opposing water outcomes of bioenergy and reforestation-based mitigation pathways". This study investigates how large-scale bioenergy crop expansion and reforestation affect future atmospheric water availability (precipitation minus evaporation, `P` − `E`). The figures compare the **SSP226Lu-BIOCROP** and **SSP126Lu-REFOREST** scenarios, examining changes in P − E, the spatial inequality and seasonal contrast of P − E, socioeconomic exposure to P − E reductions, and basin-scale carbon–water synergies and trade-offs.
+
+This folder contains the Python scripts for Figures 1–5 of the *Science Advances* paper "Opposing water outcomes of bioenergy and reforestation-based mitigation pathways". This study investigates how large-scale bioenergy crop expansion and reforestation affect future atmospheric water availability (precipitation minus evaporation, `P` − `E`). The figures compare the **SSP226Lu-BIOCROP** and **SSP126Lu-REFOREST** scenarios, illustrating changes in `P` − `E`, the spatial inequality and seasonal contrast of `P` − `E`, socioeconomic exposure to `P` − `E` reductions, and basin-scale carbon–water synergies and trade-offs.
 
 
 ## Figure scripts
